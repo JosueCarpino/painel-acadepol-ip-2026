@@ -2,6 +2,16 @@
 
 Dashboard web estático com grade, disciplinas, avaliações, diário e comparação curricular. Inclui **136 registros de grade**, de 24/09 a 05/12/2026. As semanas de 09–14/11 (**40 h/a**), 16–21/11 (**22 h/a**), 23–28/11 (**64 h/a**) e 30/11–05/12 (**58 h/a**) entram como **concluídas apenas para cálculo**, totalizando **490 h/a de referência** até 05/12. Essas projeções não comprovam realização nem frequência oficial. Os dois blocos ilegíveis de 11 e 14/11 e a célula ilegível de 30/11 não recebem horas. As aulas anteriores já marcadas como realizadas continuam preservadas.
 
+## Avaliações atualizadas em 29/11/2026
+
+| Disciplina | Data | Horário | Local | Ambiente |
+|---|---|---|---|---|
+| Papiloscopia | 03/12/2026 (quinta-feira) | 16h00–17h20 | ETECAP | Sala de aula — horário excepcional |
+| Direito Administrativo Disciplinar | 09/12/2026 (quarta-feira) | 16h30–17h50 | ETECAP | Auditório |
+| Armamento, Tiro e Táticas de Confronto Armado | 11/12/2026 (sexta-feira) | 16h30–17h50 | ETECAP | Sala de aula — prova teórica |
+
+Os avisos foram encaminhados pelo usuário em 27/11/2026. As datas e os ambientes são exibidos na aba Avaliações e na Agenda.
+
 ## Acesso
 
 GitHub Pages: <https://josuecarpino.github.io/painel-acadepol-ip-2026/>
