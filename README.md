@@ -1,6 +1,6 @@
 # Painel ACADEPOL IP 2026/2027 · Turma 3
 
-Dashboard web estático com grade, disciplinas, avaliações, diário e comparação curricular. Inclui **121 registros de grade**, de 24/09 a 28/11/2026. A programação de 23 a 28/11 acrescenta **64 h/a previstas**, sem antecipar realização ou frequência. As semanas de 09–14/11 (**40 h/a**) e de 16–21/11 (**22 h/a**) entram como **concluídas somente para cálculo**, não como frequência efetiva. Os dois blocos ilegíveis de 11 e 14/11 não recebem horas. As aulas anteriores já marcadas como realizadas continuam preservadas; outros lançamentos exigem conferência.
+Dashboard web estático com grade, disciplinas, avaliações, diário e comparação curricular. Inclui **136 registros de grade**, de 24/09 a 05/12/2026. A programação de 23 a 28/11 acrescenta **64 h/a previstas** e a de 30/11 a 05/12 acrescenta **58 h/a previstas**, sem antecipar realização ou frequência. As semanas de 09–14/11 (**40 h/a**) e de 16–21/11 (**22 h/a**) entram como **concluídas somente para cálculo**, não como frequência efetiva. Os dois blocos ilegíveis de 11 e 14/11 não recebem horas. As aulas anteriores já marcadas como realizadas continuam preservadas; outros lançamentos exigem conferência.
 
 ## Acesso
 
@@ -10,9 +10,25 @@ Site HTML puro, sem instalação. Dados locais permanecem guardados no navegador
 
 A grade de novembro aparece no painel online e no arquivo `grade_turma3_2026.csv`. Ao conectar o Firebase, registros importados da grade são reconciliados sem duplicar IDs. Dados manuais existentes devem ser preservados; faça backup JSON antes de escolher substituir uma versão da nuvem.
 
+## Grade 30/11–05/12/2026: programação futura
+
+A nova imagem da grade da Turma 3 acrescenta **15 blocos identificáveis**, com **58 h/a previstas**. As aulas permanecem programadas; não são marcadas como realizadas nem entram antecipadamente no progresso pessoal. O acumulado de referência para cálculo **permanece em 368 h/a**. A soma de todos os registros de grade disponíveis passa de **432 para 490 h/a**.
+
+| Data | 08h–10h50 | 12h20–15h10 | 15h20–18h10 | h/a |
+|---|---|---|---|---:|
+| 30/11 (seg.) | Armamento — estande GM Jundiaí | Armamento — estande GM Jundiaí | Ilegível (`########`), não importado | 8 |
+| 01/12 (ter.) | Conduta Policial — GM Campinas | Crimes Eletrônicos | Crimes Eletrônicos | 12 |
+| 02/12 (qua.) | Inquérito Policial | Crimes Eletrônicos | Dados em Dispositivos Eletrônicos | 12 |
+| 03/12 (qui.) | Inquérito Policial | Defesa Pessoal / Condicionamento (GOE) | Prova de Papiloscopia, 16h–17h20, ETECAP | 10 |
+| 04/12 (sex.) | Gerenciamento de Crises | Conduta Policial — GM Campinas | — | 8 |
+| 05/12 (sáb.) | — | Armamento — estande GM Jundiaí | Armamento — estande GM Jundiaí | 8 |
+| **Total** | | | | **58 h/a** |
+
+O cálculo segue o padrão já utilizado no painel: **4 h/a por bloco regular de 08h–10h50, 12h20–15h10 ou 15h20–18h10**. A prova de Papiloscopia tem duração expressa de 1h20 na imagem e foi estimada separadamente em **2 h/a**. O campo `########` de 30/11 foi excluído por não permitir identificar a atividade. "Dados em Dispositivos Eletrônicos" foi associado provisoriamente ao subtópico 17.8 da matriz (Laboratório de Apreensão de Dispositivos Eletrônicos); confirmar se a nomenclatura corresponde exatamente.
+
 ## Grade 23–28/11/2026: programação futura
 
-A grade encaminhada em 20/11 apresenta **16 blocos de 4 h/a**, totalizando **64 h/a programadas**. Nenhum dos blocos foi marcado como realizado ou concluído apenas para cálculo. O acumulado de referência **permanece em 368 h/a**; a grade total disponível para planejamento soma **432 h/a** (368 + 64).
+A grade encaminhada em 20/11 apresenta **16 blocos de 4 h/a**, totalizando **64 h/a programadas**. Nenhum dos blocos foi marcado como realizado ou concluído apenas para cálculo. O acumulado de referência **permanece em 368 h/a**; a grade total disponível para planejamento até 05/12 soma **490 h/a** (368 h/a de referência + 64 h/a da grade de 23–28/11 + 58 h/a da grade de 30/11–05/12).
 
 | Data | 08h–10h50 (4 h/a) | 12h20–15h10 (4 h/a) | 15h20–18h10 (4 h/a) | Total |
 |---|---|---|---|---:|
