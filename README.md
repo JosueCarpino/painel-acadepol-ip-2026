@@ -189,3 +189,18 @@ A programação recebida para a Turma 3 foi incorporada à grade do painel. Nos 
 | 24–27/12 e 31/12–03/01 | Véspera de Natal, Natal e Ano Novo — sem aulas |
 
 **Importante:** a imagem contém células mescladas e não explicita a duração por disciplina em texto corrido; a distribuição por bloco segue a posição visual das atividades. As aulas aparecem como programadas, sem marcar realização, frequência ou aprovação. A carga horária é estimada a partir dos blocos de 80 minutos (2 h/a) e deve ser ajustada se a coordenação confirmar outra distribuição.
+
+
+## Avisos adicionais — dezembro de 2026 a março de 2027
+
+A lousa enviada em 17/12/2026 acrescenta as seguintes atividades ao calendário da Turma 3:
+
+| Data | Atividade | Vínculo com a matriz |
+|---|---|---|
+| 16/12/2026 | Tiro — avaliação prática (pistola) | Armamento, Tiro e Táticas de Confronto Armado |
+| 08/01/2027 | Conduta Policial — Ética/Gestão | Conduta Policial e Técnicas de Abordagem |
+| 03/03/2027 | Corrida | Defesa Pessoal Policial e Condicionamento Físico |
+| 05/03/2027 | Exercícios de solo | Defesa Pessoal Policial e Condicionamento Físico |
+| 08/03/2027 | Defesa Pessoal | Defesa Pessoal Policial e Condicionamento Físico |
+
+O aviso de 16/12 foi associado ao bloco C da grade anterior (15h20–18h10), que estava sem identificação legível. Para as demais datas, não há horário indicado. Como a lousa não informa a carga horária, os novos registros foram incluídos com **0 h/a para fins de cálculo**, sem estimar duração. Os itens são programação, não confirmação de realização ou frequência.
