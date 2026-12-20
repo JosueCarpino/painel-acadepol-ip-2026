@@ -173,3 +173,19 @@ Coleção/documento: `users/{uid}/acadepol/state`, contendo versão, conteúdo s
 - [Firebase Authentication – E-mail e senha](https://firebase.google.com/docs/auth/web/password-auth)
 - [Cloud Firestore Security Rules](https://firebase.google.com/docs/firestore/security/rules-conditions)
 - [GitHub Pages](https://docs.github.com/en/pages)
+
+## Grade 21/12/2026–03/01/2027
+
+A programação recebida para a Turma 3 foi incorporada à grade do painel. Nos dias letivos, a imagem organiza as aulas em seis blocos de duas aulas, com intervalos de 80 minutos: 08h–09h20, 09h30–10h50, 12h20–13h40, 13h50–15h10, 15h20–16h40 e 16h50–18h10. Cada bloco foi estimado em **2 h/a**. As atividades foram associadas às disciplinas correspondentes quando identificáveis; estágio foi mantido como atividade curricular separada. As linhas de Véspera de Natal, Natal e Ano Novo foram registradas como sem aula, com 0 h/a.
+
+| Data | Programação identificada |
+|---|---|
+| 21/12 | Inquérito Policial; Estágio; Armamento (GOE) |
+| 22/12 | Inquérito Policial; Armamento (GOE) |
+| 23/12 | Estágio; Informática Policial (UEP2); Armamento (GOE) |
+| 28/12 | Informática Policial (UEP2); Criminalística — exames em documentos |
+| 29/12 | Criminalística — exames em documentos; conceitos gerais |
+| 30/12 | Feminicídio e Investigação Policial; Criminalística — conceitos gerais |
+| 24–27/12 e 31/12–03/01 | Véspera de Natal, Natal e Ano Novo — sem aulas |
+
+**Importante:** a imagem contém células mescladas e não explicita a duração por disciplina em texto corrido; a distribuição por bloco segue a posição visual das atividades. As aulas aparecem como programadas, sem marcar realização, frequência ou aprovação. A carga horária é estimada a partir dos blocos de 80 minutos (2 h/a) e deve ser ajustada se a coordenação confirmar outra distribuição.
