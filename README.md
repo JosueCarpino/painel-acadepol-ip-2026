@@ -204,3 +204,8 @@ A lousa enviada em 17/12/2026 acrescenta as seguintes atividades ao calendário 
 | 08/03/2027 | Defesa Pessoal | Defesa Pessoal Policial e Condicionamento Físico |
 
 O aviso de 16/12 foi associado ao bloco C da grade anterior (15h20–18h10), que estava sem identificação legível. Para as demais datas, não há horário indicado. Como a lousa não informa a carga horária, os novos registros foram incluídos com **0 h/a para fins de cálculo**, sem estimar duração. Os itens são programação, não confirmação de realização ou frequência.
+
+
+## Conclusão das aulas já lançadas até 20/12/2026
+
+Na atualização de 20/12/2026, os blocos curriculares da grade com data até essa data, carga horária identificada e situação de aula foram marcados como **Concluída (cálculo)**. A migração cobre 136 blocos de aula/atividade curricular na grade-fonte; 86 estavam sem a marca de conclusão, 45 já estavam projetados e cinco permanecem como realização informada. Provas e avaliações, horários futuros, feriados, folgas e itens sem carga horária não são promovidos. A migração preserva lançamentos manuais e, quando há Firebase, tenta sincronizar apenas alterações que correspondam a essa migração automática. **Concluída (cálculo) não comprova presença individual nem frequência oficial.**
